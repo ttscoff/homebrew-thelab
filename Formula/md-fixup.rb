@@ -14,19 +14,19 @@ class MdFixup < Formula
   # Binary distribution (faster installation)
   if OS.mac?
     if Hardware::CPU.intel?
-      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.42/md-fixup-x86_64-apple-darwin.tar.gz"
-      sha256 "b06627a2520f11dd7f755fe61e4554c7c768d5d270c36450eaceabbbce347095"
+      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.43/md-fixup-x86_64-apple-darwin.tar.gz"
+      sha256 "d9d85db60e19507045e5b4dcafb7654427d4095a2182e4683ab020d52da457a7"
     else
-      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.42/md-fixup-aarch64-apple-darwin.tar.gz"
-      sha256 "37550cb3b51e04fecbfff1110bbdb46d16760bd61136f9c1304dc6c11b280679"
+      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.43/md-fixup-aarch64-apple-darwin.tar.gz"
+      sha256 "922704dab641c225590aae029d3e6a3ddbd8c6fa3e8e52b7ba13970ffac79976"
     end
   else
     if Hardware::CPU.intel?
-      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.42/md-fixup-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "59ce679f18842a28a4b5e3ec611e1d577c4c5b42efd7417260eeffb77b15af9c"
+      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.43/md-fixup-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d1f95cfb5f57ccb54ddbed42a6cf3e948f928a9f33ab4e0ad03bf7c8894efac2"
     else
-      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.42/md-fixup-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a8376e0dd9b6772ef2cd3c134f9a01c067c98788a43adc2756a938c599f89019"
+      url "https://github.com/ttscoff/md-fixup/releases/download/v0.1.43/md-fixup-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7d0c584ffacb4af4cd05ed9fc3124131324515199a2d23c38132a3f4effd48a8"
     end
   end
 
